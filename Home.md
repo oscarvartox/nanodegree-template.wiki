@@ -4,7 +4,7 @@
 
 ### Mac OS X
 
-Use [this](setup-mac-explanation.md) instructions if you are using Mac OS X for development.
+Use [this](setup-mac-explanation) instructions if you are using Mac OS X for development.
 
 ### Linux
 
