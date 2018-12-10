@@ -1,4 +1,4 @@
-# Instructions to start a Nanodegree with the Template
+# Instructions to start a Nanodegree with the Template: Mac OS X
 
 Let's review how to start a Nanodegree using the
 Nanodegree Template hosted at:
@@ -31,7 +31,6 @@ First, we are going to review the requirements for Mac OS X.
    <https://github.com/oscarvarto/nanodegree-template>
 
 3. Step 3: For me, my $WORKDIR `/Users/oscarvarto/Nanodegrees/`.
-
 4. Clone this repo. You can use the command line to do it, and use something like:
 
    ```shell

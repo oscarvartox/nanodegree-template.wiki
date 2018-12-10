@@ -2,10 +2,8 @@
 
 ## Instructions for maintainers/creators of the Nanodegrees
 
-### Mac OS X
+Use the corresponding page for your Operating System:
 
-Use [this](setup-mac-explanation) instructions if you are using Mac OS X for development.
-
-### Linux
-
-### Windows 10
++ [Mac OS X development](setup-mac-explanation).
++ [Linux development](setup-linux-explanation).
++ [Windows 10 development](setup-windows-10-explanation).
