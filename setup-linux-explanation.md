@@ -8,7 +8,7 @@ Nanodegree Template hosted at:
 First, we are going to review the requirements for Ubuntu Linux (Debian based distros should be
 similar).
 
-## STEPS
+## Steps
 
 1. Install docker for your platform.
 

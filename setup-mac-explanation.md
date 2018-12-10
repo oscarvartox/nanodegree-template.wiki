@@ -7,7 +7,7 @@ Nanodegree Template hosted at:
 
 First, we are going to review the requirements for Mac OS X.
 
-## STEPS
+## Steps
 
 1. Install docker for your platform.
 
