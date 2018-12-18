@@ -3,7 +3,7 @@
 Let's review how to start a Nanodegree using the
 Nanodegree Template hosted at:
 
-<https://github.com/oscarvarto/nanodegree-template>
+<https://github.com/oscarvartox/nanodegree-template>
 
 First, we are going to review the requirements for Windows 10.
 
@@ -30,14 +30,14 @@ First, we are going to review the requirements for Windows 10.
      ![Assign enough RAM and processing power](images/assign-enough-resources.PNG)
 
      + Allow local drive usage
-     
+
      ![Allow local drive usage](images/assign-disk-permissions.PNG)
 
-2.  Step 2 reads: "Fork this repo":
-   <https://github.com/oscarvarto/nanodegree-template>
+2. Step 2 reads: "Fork this repo":
+   <https://github.com/oscarvartox/nanodegree-template>
 
 3. For me, %WORKDIR% is `C:\Users\ovarg`.
-4. To clone your fork you should have `git` installed. You could install it using a 
+4. To clone your fork you should have `git` installed. You could install it using a
 
    + [GUI installer](https://git-scm.com/download/win).
    + [Command line installer with Chocolatey](https://chocolatey.org/), by using a `Powershell`
@@ -50,10 +50,10 @@ First, we are going to review the requirements for Windows 10.
    Once you have `git` installed, clone your repo with `Powershell` with the usual instruction:
 
     ```powershell
-    git clone git@github.com:oscarvarto/nanodegree-template.git ai-nanodegree
+    git clone git@github.com:oscarvartox/nanodegree-template.git ai-nanodegree
     ```
 
-    If you wanted your nanodegree to be named `ai-nanodegree`. Notice I am using `git` protocol
+    If you wanted your nanodegree to be named `ai-nanodegree`. Notice I am using `ssh` protocol
     in the above instruction. You may need to switch to `https` if you don't want to create an
     ssh key. If you are comfortable with `chocolatey`, you may also install the required
     command-line tools with
@@ -64,7 +64,44 @@ First, we are going to review the requirements for Windows 10.
 
     Once you had installed `openssh`, you may be able to follow instructions from
 
-      + <https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/>
       + <https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/>
+      + <https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/>
 
-    to use the `git` protocol.
+    to use the `ssh` protocol.
+
+5. **Inside** your newly cloned repo, you should see the following directory structure:
+
+   ![WORKDIR](images/nanodegree-template-structure.png)
+
+   and the inner `nanodegree` folder should look similar to this:
+
+   ![Inner directory](images/nanodegree-template-structure-inner-dir.png)
+
+   The important files for you, as a Nanodegree creator, are:
+
+     + `pull.ps1`
+     + `nanodegree\publish.sh`
+     + `run.ps1`
+
+   **Optionally**, and only if you want to get newer packages/dependencies: `Dockerfile` and `build.sh`.  
+
+   In the simplest use case, you would only need to call `pull.ps1`. It is (very) possible, that
+   you have to `Set-ExecutionPolicy` first using a Powershell window with admin privileges. For
+   example, if we try to execute the `build.ps1` script as is, we get an error because we don't
+   have enough permissions to execute arbitrary powershell scripts:
+
+   ![Running scripts is disabled on this system](images/before-set-execution-policy.png)
+
+   So, we have to allow the execution of our scripts with a Powershell Admin window, and using
+   `Set-ExecutionPolicy`, as shown in the following picture:
+
+   ![ExecutionPolicy Unrestricted](images/set-execution-policy-unrestricted.png)
+
+   After this change, it is possible to call any of our scripts. Use your elevated permissions
+   with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding` template docker image.
+
+   ```powershell
+   > .\pull.ps1
+   ```
+
+   
