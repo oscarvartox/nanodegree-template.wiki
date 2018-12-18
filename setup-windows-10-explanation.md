@@ -98,7 +98,8 @@ First, we are going to review the requirements for Windows 10.
    ![Modifying execution policy](images/execution-policy.png)
 
    After this change, it is possible to call any of our scripts. Use your elevated permissions
-   with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding` template docker image.
+   with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding`
+   template docker image.
 
    ```powershell
    > .\pull.ps1
