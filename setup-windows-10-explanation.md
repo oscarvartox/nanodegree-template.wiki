@@ -101,9 +101,9 @@ First, we are going to review the requirements for Windows 10.
    with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding`
    template docker image.
 
-   ```powershell
-   > .\pull.ps1
-   ```
+     ```powershell
+     > .\pull.ps1
+     ```
 
    ![Pulling the docker image](images/docker-pull-scaffolding-template.png)
 
