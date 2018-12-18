@@ -144,4 +144,8 @@ First, we are going to review the requirements for Windows 10.
 
        ![Edit your PATH environment variable](images/edit-environment-variables.png)
 
+       Press the `Environment Variables` button in the dialog:
+
+       ![Press env var button](images/edit-environment-variables-2.png)
+
      + Install sbt from https://www.scala-sbt.org/download.html.
