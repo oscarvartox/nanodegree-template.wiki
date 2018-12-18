@@ -101,16 +101,18 @@ First, we are going to review the requirements for Windows 10.
    with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding`
    template docker image.
 
-     ```powershell
-     > .\pull.ps1
-     ```
+    ```powershell
+    > .\pull.ps1
+    ```
+
+   And you should see something like this:
 
    ![Pulling the docker image](images/docker-pull-scaffolding-template.png)
 
    Notice that the above instruction will work only if you have already started the docker
    service.
 
-   Once you have pulled the docker image, you can start using it by calling `.\run.ps1`:
+6. Once you have pulled the docker image, you can start using it by calling `.\run.ps1`:
 
    ```powershell
    > .\run.ps1
@@ -119,3 +121,6 @@ First, we are going to review the requirements for Windows 10.
    ![Template working](images/template-Windows10-working.png)
 
    You can browse the initial Template using the `localhost:4000/scala-essentials-nanodegree/index.html` index page.
+
+   *Note*: It may be possible that this step fails with a message saying that
+   some folders don't exist.
