@@ -33,6 +33,14 @@ First, we are going to review the requirements for Windows 10.
 
      ![Allow local drive usage](images/assign-disk-permissions.PNG)
 
+     **Note**: If you are using your corporate account, you may be unable to share your local
+     drive. In that case, a workaround is to create another User account, that is not using
+     your Microsoft (work) credentials to login, and add that account to the `docker-users` group.
+
+     ![Add your account to docker-users group](images/add-docker-users-computer-management.png)
+
+     For more information, please [take a look at this ticket](https://github.com/docker/for-win/issues/868)
+
 2. Step 2 reads: "Fork this repo":
    <https://github.com/oscarvartox/nanodegree-template>
 
