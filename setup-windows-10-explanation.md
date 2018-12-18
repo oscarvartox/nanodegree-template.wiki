@@ -93,7 +93,7 @@ First, we are going to review the requirements for Windows 10.
    ![Running scripts is disabled on this system](images/before-set-execution-policy.png)
 
    So, we have to allow the execution of our scripts with a Powershell Admin window, and using
-   `Set-ExecutionPolicy`, as shown in the following picture:
+   `Set-ExecutionPolicy`, as shown in the following picture:  
 
    ![Modifying execution policy](images/set-execution-policy-unrestricted.png)
 
