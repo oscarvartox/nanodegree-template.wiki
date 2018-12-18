@@ -122,5 +122,26 @@ First, we are going to review the requirements for Windows 10.
 
    You can browse the initial Template using the `localhost:4000/scala-essentials-nanodegree/index.html` index page.
 
-   *Note*: It may be possible that this step fails with a message saying that
-   some folders don't exist.
+   **Note**: It may be possible that this step fails with a message saying that
+   some folders don't exist. That might happen if you have never used `sbt` in your
+   development machine. One way to solve the error message saying that `.ivy2` folders
+   and others don't exist, is to call sbt for the very first time and simply asking
+   that it returns the version you have installed:
+
+   ```powershell
+   > sbt about
+   ```
+
+   The above solution, will only work, of course, if you already have installed `sbt` and
+   a working installation of java.
+
+     + If you are doing development, it might make sense for you to download
+       [latest HotSpot (version 11 at the moment of writing) from AdoptOpenJDK](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
+       for your Windows installation.
+
+       You have to make sure that `java` is in your `%PATH%`. You can add that manually to
+       your `%PATH%` environment variables by *editing your system/user environment variables*:
+
+       ![Edit your PATH environment variable](images/edit-environment-variables.png)
+
+     + Install sbt from https://www.scala-sbt.org/download.html.
