@@ -103,5 +103,3 @@ First, we are going to review the requirements for Windows 10.
    ```powershell
    > .\pull.ps1
    ```
-
-   
