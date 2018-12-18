@@ -103,3 +103,18 @@ First, we are going to review the requirements for Windows 10.
    ```powershell
    > .\pull.ps1
    ```
+
+   ![Pulling the docker image](images/docker-pull-scaffolding-template.png)
+
+   Notice that the above instruction will work only if you have already started the docker
+   service.
+
+   Once you have pulled the docker image, you can start using it by calling `.\run.ps1`:
+
+   ```powershell
+   > .\run.ps1
+   ```
+
+   ![Template working](images/template-Windows10-working.png)
+
+   You can browse the initial Template using the `localhost:4000/scala-essentials-nanodegree/index.html` index page.
