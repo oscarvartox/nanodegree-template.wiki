@@ -51,6 +51,9 @@ First, we are going to review the requirements for Windows 10.
    + [Command line installer with Chocolatey](https://chocolatey.org/), by using a `Powershell`
      with admin permissions:
 
+     To install `chocolatey`, follow instructions for `cmd.exe` or `powershell` (your choice)
+     from <https://chocolatey.org/install>
+
     ```powershell
     choco install git
     ```
@@ -58,13 +61,12 @@ First, we are going to review the requirements for Windows 10.
    Once you have `git` installed, clone your repo with `Powershell` with the usual instruction:
 
     ```powershell
-    git clone git@github.com:oscarvartox/nanodegree-template.git ai-nanodegree
+    git clone git@github.com:oscarvartox/nanodegree-template.git
     ```
 
-    If you wanted your nanodegree to be named `ai-nanodegree`. Notice I am using `ssh` protocol
-    in the above instruction. You may need to switch to `https` if you don't want to create an
-    ssh key. If you are comfortable with `chocolatey`, you may also install the required
-    command-line tools with
+    Notice I am using `ssh` protocol in the above instruction. You may need to switch to
+    `https` if you don't want to create an ssh key. If you are comfortable with `chocolatey`,
+    you may also install the required command-line tools with
 
      ```powershell
      choco install openssh
@@ -76,6 +78,11 @@ First, we are going to review the requirements for Windows 10.
       + <https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/>
 
     to use the `ssh` protocol.
+
+    It is strongly recommended that you use `ssh` for additional security and development
+    convenience. You will be able to perform `git` operations (e.g. `push`, `pull`, etc.)
+    without entering your credentials every time. That will speed up your development cycle
+    in the long term.
 
 5. **Inside** your newly cloned repo, you should see the following directory structure:
 
