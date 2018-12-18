@@ -137,10 +137,15 @@ First, we are going to review the requirements for Windows 10.
 
      + If you are doing development, it might make sense for you to download
        [latest HotSpot (version 11 at the moment of writing) from AdoptOpenJDK](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
-       for your Windows installation.
+       for your Windows installation. You can unzip the file in `C:\jdk-11.0.1-13`
+       (or similar name, according to your preferences, and the version you actually
+       downloaded). That location can be the value of your `JAVA_HOME` environment
+       variable.
 
-       You have to make sure that `java` is in your `%PATH%`. You can add that manually to
-       your `%PATH%` environment variables by *editing your system/user environment variables*:
+       ![jdk-11 decompressed](images/jdk-11-decompressed.png)
+
+       You have to make sure that `java` is in your `PATH`. You can add `%JAVA_HOME%\bin` manually to your `PATH` environment variables by
+       *editing your system/user environment variables*:
 
        ![Edit your PATH environment variable](images/edit-environment-variables.png)
 
@@ -148,4 +153,31 @@ First, we are going to review the requirements for Windows 10.
 
        ![Press env var button](images/edit-environment-variables-2.png)
 
+       Create a `JAVA_HOME` variable with the value of your actual path you used to unzip
+       your JAVA OpenJDK download:
+
+       ![Create a JAVA_HOME env var](images/java-home-environment-variable.png)
+
+       And finally, make sure to add `%JAVA_HOME%\bin` to your `PATH`. If you have admin
+       privileges, you could modify your System Variables, otherwise, you would have to
+       modify your `User` environment variables accordingly, following an identical procedure.
+
+       ![Adding bin directory to your PATH](images/adding-javahome-bin-to-path.png)
+
+       Verify you can call `java`/`javac` from a newly created powershell window, by reading the
+       version you have installed in your system.
+
+       ![Java and Javac in PATH verification](images/java-javac-in-path-verification.png)
+
      + Install sbt from https://www.scala-sbt.org/download.html.
+
+       Verify that you have sbt installed and present in your `PATH`, by calling `sbt about`.
+
+       ![Calling sbt about for the first time](images/calling-sbt-about.png)
+
+       This downloads binaries and caches them in sbt/scala/ivy specific directories. **It is
+       important that this directories exist** in your development machine installation, because
+       the docker image mounts this locations as volumes, so that the downloads are cached there,
+       and you don't have to download everything every time you use the Template system.
+
+       ![Final output of sbt about](images/final-output-sbt-about.png)
