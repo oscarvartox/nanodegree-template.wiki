@@ -105,9 +105,9 @@ First, we are going to review the requirements for Windows 10.
     > .\pull.ps1
     ```
 
-   And you should see something like this:
+   And you should see something like this:  
 
-   ![Pulling the docker image](images/docker-pull-scaffolding-template.png)
+   ![Pulling the image](images/docker-pull.png)
 
    Notice that the above instruction will work only if you have already started the docker
    service.
