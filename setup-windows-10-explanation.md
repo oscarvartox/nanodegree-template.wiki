@@ -95,7 +95,7 @@ First, we are going to review the requirements for Windows 10.
    So, we have to allow the execution of our scripts with a Powershell Admin window, and using
    `Set-ExecutionPolicy`, as shown in the following picture:
 
-   ![ExecutionPolicy Unrestricted](images/set-execution-policy-unrestricted.png)
+   ![Modifying execution policy](images/set-execution-policy-unrestricted.png)
 
    After this change, it is possible to call any of our scripts. Use your elevated permissions
    with care and call `pull.ps1`, which simply pulls tag `v0.1` of our `nanodegree-scaffolding` template docker image.
