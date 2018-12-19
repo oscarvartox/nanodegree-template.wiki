@@ -71,6 +71,11 @@ following picture:
 
 ![Erase most modules](images/erase-most-modules-contents.png)
 
+You will have to modify the list of modules in the file
+`nanodegree-template/nanodegree/src/main/resources/microsite/data/menu.yml` :
+
+![Location of menu.yml](images/location-menu-yml.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
