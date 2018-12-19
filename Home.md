@@ -109,6 +109,19 @@ location:
 
 ![Erase most slide contents](images/erase-most-slide-contents.png)
 
+Modify `index.md` contents to suite your needs:
+
+![Modify index.md](images/modify-index-md.png)
+
+Execute `run.ps1` again, and inspect the landing page, the Documentation section as well as
+the slide section.
+
+![Inspecting landing page](images/inspecting-landing-page.png)
+
+![Inspecting navigation menu](images/inspecting-navigation-menu.png)
+
+![Inspecting slides](images/inspecting-slides.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
