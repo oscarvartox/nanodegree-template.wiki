@@ -63,6 +63,14 @@ in the following picture:
 
 ![Modifying landing page](images/modifying-landing-page.png)
 
+Notice that the contents of the web browser doesn't reload automatically. Currently we have
+to stop the `run.ps1` script, and run it again.
+
+After you have stopped `run.ps1`, erase almost all the slides, and modules, as shown in the
+following picture:
+
+![Erase most modules](images/erase-most-modules-contents.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
