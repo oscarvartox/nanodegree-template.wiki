@@ -118,21 +118,21 @@ the slide section.
 
 ![Inspecting landing page](images/inspecting-landing-page.png)
 
+Take a look at the **sample contents of Module 4**, that will let you know some of the
+things you can do out-of-the-box with the templating system as is at this point.
+
 ![Inspecting navigation menu](images/inspecting-navigation-menu.png)
 
-Take a look at the sample contents of Module 4, that will let you know some of the things you can
-do out-of-the-box with the templating system as is at this point:
-
-+ GitHub flavored Markdown support for contents: different styling (bold, emphasis/italics),
++ **GitHub flavored Markdown support** for contents: different styling (bold, emphasis/italics),
   hyperlinks (external and internal), code snippets (using syntax highlighting for different
   programming languages).
-+ Math rendering support for scientific contents, leveraging MathJax. You can use single dollar
-  sign for inline math, and double dollar signs for displayed math. Take a look at the sample
-  contents if you want to take advantage of the builtin support for LaTeX we have in the
++ **Math rendering support** for scientific contents, leveraging **MathJax**. You can use single
+  dollar sign for inline math, and double dollar signs for displayed math. Inspect the sample
+  contents if you want to take advantage of the built-in **support for LaTeX** we have in the
   template. This can be of great value to document Machine Learning, Computer Science
-  algorithms, and other math heavy contents with superb quality.
+  algorithms, and other math heavy contents with **superb quality**.
 
-The slide section has a clean and simple appeareance that you can customize, taking advantage
+**The slide section** has a clean and simple appeareance that you can customize, taking advantage
 of modern Web technologies. To customize the Sliding for your Web site, take a look at the
 documentation of the excellent `reveal.js` project.
 
