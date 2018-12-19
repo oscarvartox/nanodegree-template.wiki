@@ -14,4 +14,6 @@ Use the corresponding page for your Operating System:
 
 #### Working on Windows 10
 
-**TODO**.
+### Publishing the Nanodegree to GitHub Pages
+
+### From Windows 10
