@@ -132,6 +132,13 @@ do out-of-the-box with the templating system as is at this point:
   template. This can be of great value to document Machine Learning, Computer Science
   algorithms, and other math heavy contents with superb quality.
 
+The slide section has a clean and simple appeareance that you can customize, taking advantage
+of modern Web technologies. To customize the Sliding for your Web site, take a look at the
+documentation of the excellent `reveal.js` project.
+
++ <https://revealjs.com/#/>
++ <https://github.com/hakimel/reveal.js/>
+
 ![Inspecting slides](images/inspecting-slides.png)
 
 ### Publishing the Nanodegree to GitHub Pages
