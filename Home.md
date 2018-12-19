@@ -57,6 +57,12 @@ environment. After that, you should be able to see the new title in the landing 
 
 ![AI Nanodegree landing page](images/ai-nanodegree-landing-page.png)
 
+Now, let's modify the landing page. You will have to change the contents of
+`nanodegree-template/nanodegree/src/main/tut/index.md` for that, as shown
+in the following picture:
+
+![Modifying landing page](images/modifying-landing-page.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
