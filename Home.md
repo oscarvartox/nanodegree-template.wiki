@@ -76,6 +76,39 @@ You will have to modify the list of modules in the file
 
 ![Location of menu.yml](images/location-menu-yml.png)
 
+Erase all the sample contents, except that one for `module4.html`, which can
+be a good guide for content writers on some of the stuff you can do with
+current Template. Make it look something like the following:
+
+```yml
+options:
+
+    #############################
+    # DOCUMENTATION
+    #############################
+
+  - title: Welcome!
+    url: docs.html
+    menu_type: docs
+  
+  - title: M4 - Functions
+    url: docs/module4.html
+    menu_type: docs
+
+    #############################
+    # SLIDES
+    #############################
+
+  - title: M4 - Functions
+    url: slides/module4.html
+    menu_type: slides
+```
+
+Erase all the sample slides, except for those corresponding to `module4` in the following
+location:
+
+![Erase most slide contents](images/erase-most-slide-contents.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
