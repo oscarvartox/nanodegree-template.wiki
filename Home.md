@@ -141,6 +141,14 @@ documentation of the excellent `reveal.js` project.
 
 ![Inspecting slides](images/inspecting-slides.png)
 
+**Gitter support** can be leveraged once you create a room in the IntersysConsulting organization
+page. You should have admin priviles to do that, but once created, you could ask other members for
+help there:
+
+![Asking for help gitter channel](images/gitter-support-inline.png)
+
+![Asking for help gitter channel 2](images/gitter-support.png)
+
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
