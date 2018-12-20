@@ -208,3 +208,20 @@ help there:
    for this.
 
    ![gh-pages branch is used to publish your site](images/gh-pages-branch-for-publishing.png)
+
+6. The easiest way to publish your site on Windows 10 (YMMV), is by using Python's `ghp-import`.
+   I recommend that you install it using `pip` (once you have already installed, say, Python 3.X
+   and it is available in your `PATH`), with something like `> pip install ghp-import`.
+
+   Once you have installed `ghp-import` and it is available in your `PATH` (you may need to add
+   it from the `scripts` folder where it is installed by `pip`).
+
+   ![Adding scripts folder to your PATH to find ghp-import](images/adding-scripts-folder-to-path.png)
+
+   Now, you are ready to publish your site, you only need to pass `ghp-import` the `_site` folder
+   as a parameter. You may need to do something like (assuming you are calling the command from
+   the root of your repository):
+
+   ```powershell
+   > ghp-import.exe .\nanodegree\_site\
+   ```
