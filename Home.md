@@ -32,7 +32,7 @@ lazy val root = (project in file(".")).
     name := "ai-nanodegree",
     micrositeName := "AI Nanodegree",
     micrositeDescription      := "AI Nanodegree",
-    micrositeBaseUrl	        := "/ai-nanodegree",
+    micrositeBaseUrl          := "/ai-nanodegree",
     micrositeDocumentationUrl := "/ai-nanodegree/docs.html",
     micrositeStaticDirectory  := (resourceDirectory in Compile).value / "microsite" / "slides",
     micrositeAuthor           := "Intersys Consulting",
@@ -225,3 +225,7 @@ help there:
    ```powershell
    > ghp-import.exe .\nanodegree\_site\
    ```
+
+   Notice that using `publish.sh -s` script won't work smoothly on Docker. That is expected to
+   work fine when you are developing using your "native" development environment
+   (Linux/Mac OS X).
