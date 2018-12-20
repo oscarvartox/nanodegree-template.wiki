@@ -152,3 +152,59 @@ help there:
 ### Publishing the Nanodegree to GitHub Pages
 
 ### From Windows 10
+
+1. Remove current origin from the template.
+
+   ```shell
+   git remote remove origin
+   ```
+
+2. Create a repo somewhere you have permissions to publish in GitHub. For this example, I created
+   `oscarvartox/ai-nanodegree`
+
+   ```shell
+   git remote add origin git@github.com:oscarvartox/ai-nanodegree.git
+   ```
+
+3. Create a `develop` branch with current contents, and push it to your new origin.
+
+   ```shell
+   git checkout -b develop
+   git push -u origin develop
+   ```
+
+4. At this point, we don't have a remote `gh-pages` branch, and it is necessary to create that one
+   in the remote repository. We recommend that you follow instructions given in the [`README.md`
+   for `sbt-ghpages`](https://github.com/sbt/sbt-ghpages#initializing-the-gh-pages-branch). We
+   are copying (somewhat tweaked for Powershell/Windows 10) those instructions here for the sake
+   of completeness:
+
+   ```powershell
+   # Using a fresh, temporary clone is safest for this procedure
+   > mkdir -p C:\tmp
+   > pushd C:\tmp
+   > git clone git@github.com:youruser/yourproject.git
+   > cd yourproject
+
+   # Create branch with no history or content
+   > git checkout --orphan gh-pages
+   > git rm -rf .
+
+   # Establish the branch existence
+   > git commit --allow-empty -m "Initialize gh-pages branch"
+   > git push origin gh-pages
+
+   # Return to original working copy clone, we're finished with the /tmp one
+   > popd
+   > rm -Recurse -Force C:\tmp\yourproject
+   ```
+
+   **Note**: even when those instructions were written with a Linux shell in mind, similar
+   instructions work for Windows 10 as well. Specifically, you might need to change the
+   paths given in the instructions. For example, instead of using `/tmp`, you might need to
+   use `C:\tmp`.  
+
+5. Verify the settings of your repository. You would need admin privileges (in your GitHub repo)
+   for this.
+
+   ![gh-pages branch is used to publish your site](images/gh-pages-branch-for-publishing.png)
