@@ -229,3 +229,12 @@ help there:
    Notice that using `publish.sh -s` script won't work smoothly on Docker. That is expected to
    work fine when you are developing using your "native" development environment
    (Linux/Mac OS X).
+
+   After this, you *still* need to push your site contents. Simply do it with
+
+   ```powershell
+   > git push origin gh-pages
+   ```
+
+   Don't forget to commit and push your local changes to `develop` branch also (before pushing to
+   `gh-pages`).
