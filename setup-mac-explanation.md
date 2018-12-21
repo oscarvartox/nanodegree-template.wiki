@@ -7,6 +7,25 @@ Nanodegree Template hosted at:
 
 ## Developing by direct installation of prerequisites
 
+If you know your way, this is the recommended approach for Mac OS X. It will be faster and simpler.
+Personally, I recommend the usage of `homebrew` to install (some) dependencies. Install it following 
+[Homebrew install instructions](https://brew.sh/).
+
+Some prerequisites:
+
++ ruby
++ jekyll
++ pandoc
++ sbt
++ scala
++ A recent version of OpenJDK
+
+Clone this repo, and focus in the contents of the inner folder `nanodegree`. Use `publish.sh` to
+develop locally and to publish your site to GitHub pages. You may need to setup `gh-pages` branch first
+because we are assuming you are using this branch to publish your site. Take a look at the
+documentation from `sbt-ghpages` plugin, that is used by this project. You may find the section
+<https://github.com/sbt/sbt-ghpages#initializing-the-gh-pages-branch> specially valuable.
+
 ## Developing using Docker
 
 1. Install docker for your platform.
