@@ -3,11 +3,11 @@
 Let's review how to start a Nanodegree using the
 Nanodegree Template hosted at:
 
-<https://github.com/oscarvarto/nanodegree-template>
+<https://github.com/oscarvartox/nanodegree-template>
 
-First, we are going to review the requirements for Mac OS X.
+## Developing by direct installation of prerequisites
 
-## Steps
+## Developing using Docker
 
 1. Install docker for your platform.
 
@@ -28,16 +28,14 @@ First, we are going to review the requirements for Mac OS X.
    into Docker containers.
 
 2. Step 2 reads: "Fork this repo":
-   <https://github.com/oscarvarto/nanodegree-template>
+   <https://github.com/oscarvartox/nanodegree-template>
 
-3. Step 3: For me, my $WORKDIR `/Users/oscarvarto/Nanodegrees/`.
+3. Step 3: For me, my $WORKDIR `/Users/oscarvarto/gitRepos/nanodegree-template`.
 4. Clone this repo. You can use the command line to do it, and use something like:
 
    ```shell
-   git clone https://github.com/oscarvarto/nanodegree-template ai-nanodegree
+   git clone https://github.com/oscarvartox/nanodegree-template
    ```
-
-   if you wanted your nanodegree to be named `ai-nanodegree`.
 
 5. **Inside** your newly cloned repo, you would find the following directory
    structure:
