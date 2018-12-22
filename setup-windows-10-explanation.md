@@ -1,6 +1,22 @@
-# Instructions to start a Nanodegree with the Template: Windows 10
+# Instructions to start a Nanodegree with the Template
 
-## Prerequisites: Java and sbt
+## Windows 10 with Windows Subsystem for Linux
+
+If you know how your way through linux command line, it might be more convenient for you to use WSL, and
+install the prerequisites:
+
++ ruby
++ jekyll
++ pandoc
++ sbt
++ scala
++ A recent version of OpenJDK
+
+Use `publish.sh` to develop locally and publish your site to GitHub pages.
+
+## Windows 10 with Docker
+
+### Prerequisites: Java and sbt
 
 This solution, will only work, of course, if you already have installed `sbt` and
 a working installation of java.
